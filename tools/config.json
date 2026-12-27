@@ -1,0 +1,33 @@
+{
+ "n": 5179,
+ "name": "Pixel Art in Games Curator",
+ "function": "pixel art in games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#fffffc",
+ "layout": "headset",
+ "port": 51790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (pixel art sprites)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 30 h16 v16 H34 Z M66 30 h16 v16 H66 Z M50 46 h16 v16 H50 Z M34 62 h16 v16 H34 Z M66 62 h16 v16 H66 Z M50 78 h16 v16 H50 Z\" fill=\"#fffffc\"/><path d=\"M26 22 h68 v76 H26 Z\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"5\"/></svg>"
+}
